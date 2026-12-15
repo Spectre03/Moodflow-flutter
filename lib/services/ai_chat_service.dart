@@ -115,7 +115,6 @@ Most common mood: ${stats['mostCommonColor'] != null ? MoodColorData.findClosest
       
       return responseText;
     } on GenerativeAIException catch (e) {
-      print('AI Error: ${e.message}');
       if (e.message.contains('API_KEY_INVALID') || e.message.contains('API key')) {
         return '''
 ⚠️ API Key Issue Detected
@@ -143,7 +142,6 @@ The key should start with: AIza...
         return 'I encountered an error: ${e.message}\n\nPlease try again or check your API key settings.';
       }
     } catch (e) {
-      print('Unexpected error: $e');
       return '''
 I\'m having trouble connecting right now. This could be due to:
 
@@ -183,11 +181,9 @@ Keep it warm, encouraging, and under 100 words.
 
       final response = await _chatSession!.sendMessage(Content.text(prompt));
       return response.text ?? 'I need more mood data to provide meaningful insights. Keep logging your moods!';
-    } on GenerativeAIException catch (e) {
-      print('Pattern analysis error: ${e.message}');
+    } on GenerativeAIException catch (_) {
       return 'I\'m having trouble analyzing your patterns right now. Please check your API key and try again.';
-    } catch (e) {
-      print('Unexpected pattern analysis error: $e');
+    } catch (_) {
       return 'I couldn\'t analyze your mood patterns right now. Please try again later.';
     }
   }

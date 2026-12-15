@@ -90,7 +90,6 @@ How are you feeling today? 💙
           ));
           return;
         } catch (e) {
-          print('Real AI failed, falling back to Mock AI: $e');
           _usingRealAI = false;
         }
       }
@@ -172,7 +171,6 @@ ${_apiKey == null ? '\n🔑 Want real AI? Tap settings to add your API key (work
         try {
           response = await _realAiService!.sendMessage(text);
         } catch (e) {
-          print('Real AI failed, using Mock AI: $e');
           _usingRealAI = false;
           response = await _mockAiService.sendMessage(text);
         }
@@ -212,7 +210,6 @@ ${_apiKey == null ? '\n🔑 Want real AI? Tap settings to add your API key (work
         try {
           analysis = await _realAiService!.analyzeMoodPattern();
         } catch (e) {
-          print('Real AI failed, using Mock AI: $e');
           _usingRealAI = false;
           analysis = await _mockAiService.analyzeMoodPattern();
         }
