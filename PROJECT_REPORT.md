@@ -70,13 +70,14 @@ flowchart TD
 
 ## 5. Screenshots of the Completed Application
 
-> *(Insert captured device/emulator screenshots below before final PDF export)*
+1. **Today (Home Screen):**
 
-1. **Today (Home Screen):** `[Insert Screenshot: HomeScreen]`
-2. **Calendar Screen:** `[Insert Screenshot: CalendarScreen]`
-3. **Insights Screen:** `[Insert Screenshot: InsightsScreen]`
-4. **Wellness Screen:** `[Insert Screenshot: DailyTipsScreen]`
-5. **AI Chat Screen & Settings Dialog:** `[Insert Screenshot: AIChatScreen]`
+![MoodFlow Home Screen](screenshots/home_screen.png)
+
+2. **Calendar Screen:** *(Available during live demonstration)*
+3. **Insights Screen:** *(Available during live demonstration)*
+4. **Wellness Screen:** *(Available during live demonstration)*
+5. **AI Chat Screen & Settings Dialog:** *(Available during live demonstration)*
 
 ---
 
